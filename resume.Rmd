@@ -1,0 +1,72 @@
+---
+title: "Resume"
+output: 
+  html_document:
+    toc: true
+    toc_float: true
+---
+
+## Skills
+Skilled in R and Python. Beginner in HTML/CSS, MATLAB, and Java. Proficient in Microsoft Excel, Word, Powerpoint, and Google Drive (Docs, Spreadsheets, Slides). Canva. Figma. Fluent in Bangla. Limited working proficiency in French. Painting. Singing. Photography. Photoshop. Babysitting. Tutoring. ImageJ. Tableau.
+<br> 
+
+## Education
+
+**Columbia University Mailman School of Public Health** - New York City, NY  
+M.S. in Environmental Health Data Science  
+September 2025 - August 2026 (Expected)
+
+* Extracurricular Activities: Columbia Students for One Health, Columbia Muslim Students for Health Equity, NYS Public Health Association at Columbia
+
+**Barnard College, Columbia University** - New York City, NY  
+B.A. in Computational Biology and Economics  
+September 2021 - May 2025
+
+* Extracurricular Activities: Columbia MSF (Doctors WIthout Borders) Political and Sponsorship Committees, Columbia MSA Social Media and General Event Planning OCM, Barnard Senior Council, Barnard SGA Campus Life Committee, Pixel @ CSC, Columbia Chess Club, Columbia Breast Cancer Society Content and Editorial Committee Head, Center for Engaged Pedagogy Student Advisory Committee, National Science Foundation Focus Group, Columbia Club Bangla
+* Volunteering: Columbia-Bronx Oncology Living Daily Program, Columbia Disability Services Notetaker, Modulus Research Environmental Biotechnology Hackathon Mentor, Project Sunshine Fundraising Committee at CU/BC Chapter
+* Awards: April Benson Scholarship Fund 2024-2025, April Benson Scholarship Fund 2023-2024, Dean’s List Fall 2024, Dean’s List Spring 2025
+<br> 
+
+## Professional Experience
+
+**Research Assistant at Deyssenroth Lab** - Columbia University Mailman School of Public Health  
+May 2024 - PRESENT  
+
+* Analyzing umbilical cord blood extracellular vesicle (EV) small RNA-seq data using exceRpt pipeline as a comparison for manual EV small-RNA processing for Spring 2025.
+* Studied the relationship between neurodevelopmental outcomes (CBCL scores) and placental gene expression levels using R during Fall 2024. Received academic credit for this research.
+* Analyzed sex specific differences in placental gene expression using R and Linux during the Summer of 2024. Research was funded by the Barnard Summer Research Institute (SRI).
+
+**AI Studio Project** - Memorial Sloan Kettering Cancer Center (MSKCC)  
+August 2023 - PRESENT  
+
+* Collaborating with five team members on a machine learning project under the guidance of the technical director/ principal data scientist, Aleksandr Petrov, at MSKCC to evaluate the effectiveness of fine-tuning large learning models (LLMs) on MIMIC-III clinical data. Scoring pairs of LLMs such as LLAMA-2 and Asclepius-7B and Small-T5 and Clinical-T5 using MedQuAD medical question answering dataset as a benchmark. Working on publishing a journal article with our findings.
+
+**Peer Tutor at Barnard Dean's Office for Advising and Support** - Barnard College  
+September 2024 - May 2025  
+
+* Tutor students in Intermediate Microeconomics, Calculus 3, and Elementary French I. Assist students with their homework, explain concepts they need help with, and help them prepare for upcoming exams.
+
+**Notetaker for Biology and Economics Courses** - Barnard College/Columbia University  
+September 2022 - December 2024  
+
+* Type and upload notes for ECON-BC3041 Theoretical Foundations of Political Economy to Columbia Health Disability Services and for ECON-BC3080 Applied Game Theory, BIOL-BC2500 MATLAB for Scientists, and BIOL-BC2100 Molecular and Mendelian Genetics to the Center for Accessibility Resources and Disability Services at Barnard College.
+
+**Peer Mentor at Access Barnard** - Barnard College  
+April 2023 - May 2024  
+
+* Provide mentoring to three students majoring in economics, political science, and biology to teach them about campus resources and help them set academic goals they want to achieve for their first two years of college.
+
+**Preceptor** - Barnard College  
+September 2022  - May 2024  
+
+* Preceptored for Computational Sound, Introduction to Neuroscience, Black Shakespeare, and Introduction to Indian Civilization.
+* Track and manage attendance records and waitlists for students, set up/monitor Zoom sessions and other in-class technology, help prepare faculty for hybrid class sessions, adjust cameras, check ed discussion boards, and provide other logistical support.
+<br> 
+
+## Certifications
+
+* Cornell Tech Online Certificate in Machine Learning Foundations - 2023
+* Cornell Pre-College Analytics and Spreadsheet Modeling Certificate - 2020
+<br> 
+
+To go back to the homepage [click here](index.html) or click on "Home" in the top left of the navigation bar.

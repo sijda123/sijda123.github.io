@@ -1,0 +1,18 @@
+name: "Yay internet!"
+output_dir: "."
+navbar:
+  title: "Home"
+  right:
+    - text: "Resume"
+      href: resume.html
+    - text: "Dashboard"
+      href: dashboard.html
+    - icon: fa-brands fa-linkedin
+      href: https://www.linkedin.com/in/sijda-ahmed/
+    - icon: fa-envelope fa-lg
+      href: mailto:<ahmedsijda@gmail.com>
+    - icon: fa-github fa-lg
+      href: http://github.com/sijda123/
+output:
+  html_document:
+    theme: cosmo

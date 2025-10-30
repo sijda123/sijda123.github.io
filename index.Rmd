@@ -1,0 +1,17 @@
+---
+title: "Sijda's Personal Website"
+output: 
+  html_document:
+    toc: true
+    toc_float: true
+---
+
+## Introduction
+My name is Sijda Ahmed (she/her) and I am a first year Masters of Science student studying Environmental Health Data Science at the Columbia University Mailman School of Public Health. I graduated with a Bachelor of Arts in Computational Biology and Economics at Barnard College of Columbia University. I am interested in working in data analysis and bioinformatics after I complete my Masters. I have experience working with R, Python, and MATLAB.
+<br> 
+<center>
+![](images/IMG_3047.jpg){width=30%}
+</center>  
+<br>
+To learn about my academic and professional experience [click here](resume.html) or click on "Resume" in the navigation bar.  
+To take a look at a flexdashboard I created using plotly to showcase my data science skills [click here](dashboard.html) or click on "Dashboard" in the navigation bar.
